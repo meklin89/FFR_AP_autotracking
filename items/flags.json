@@ -24,84 +24,207 @@
 		"codes" : "earlyOrdeals"
 	},
 	{
-		"name" : "AirBoat",
+		"name" : "Open Progression",
 		"type" : "progressive",
+		"allow_disabled": false,
 		"stages" : [
 			{
-				"img" : "images/flags/airBoat.png",
-				"codes": "airBoat"
+				"img" : "images/flags/openProgression.png",
+				"img_mods": "@disabled",
+				"codes" : "noOpenProgression",
+				"inherit_codes": false
+			},
+			{
+				"img" : "images/flags/openProgression.png",
+				"codes" : "progressionFlag,openProgression",
+				"inherit_codes": false
+			},
+			{
+				"img" : "images/flags/extendedOpen.png",
+				"codes" : "progressionFlag,extendedOpen",
+				"inherit_codes": false
 			}
 		]
 	},
 	{
-		"name" : "Open Progression",
+		"name" : "AirBoat",
 		"type" : "progressive",
+		"allow_disabled": false,
 		"stages" : [
 			{
-				"img" : "images/flags/openProgression.png",
-				"codes" : "progressionFlag,openProgression"
+				"img": "images/flags/airBoat.png",
+				"img_mods": "@disabled",
+				"codes": "noAirBoat",
+				"inherit_codes": false
 			},
 			{
-				"img" : "images/flags/extendedOpen.png",
-				"codes" : "progressionFlag,extendedOpen"
+				"img" : "images/flags/airBoat.png",
+				"codes": "airBoat",
+				"inherit_codes": false
+			}
+		]
+	},
+	{
+		"name" : "Free Airship",
+		"type" : "progressive",
+		"allow_disabled": false,
+		"stages" : [
+			{
+				"img": "images/flags/freeAirship.png",
+				"img_mods": "@disabled",
+				"codes": "noFreeAirship",
+				"inherit_codes": false
+			},
+			{
+				"img" : "images/flags/freeAirship.png",
+				"codes": "freeAirship",
+				"inherit_codes": false
 			}
 		]
 	},
 	{
 		"name" : "Northern Docks",
-		"type" : "toggle",
-		"img" : "images/flags/northernDocks.png",
-		"codes" : "northernDocks",
-		"disabled_img" : "images/flags/noNorthernDocks.png"
+		"type" : "progressive",
+		"allow_disabled": false,
+		"stages" : [
+			{
+				"img" : "images/flags/noNorthernDocks.png",
+				"img_mods": "@disabled",
+				"codes" : "noNorthernDocks",
+				"inherit_codes": false
+			},
+			{
+				"img" : "images/flags/northernDocks.png",
+				"codes" : "northernDocks",
+				"inherit_codes": false
+			}
+		]
 	},
 	{
 		"name" : "Ryukahn Desert Dock",
-		"type" : "toggle",
-		"img" : "images/flags/luffyDock.png",
-		"codes" : "luffyDock",
-		"disabled_img" : "images/flags/noLuffyDock.png"
+		"type" : "progressive",
+		"allow_disabled": false,
+		"stages" : [
+			{
+				"img" : "images/flags/noLuffyDock.png",
+				"img_mods": "@disabled",
+				"codes" : "noLuffyDock",
+				"inherit_codes": false
+			},
+			{
+				"img" : "images/flags/luffyDock.png",
+				"codes" : "luffyDock",
+				"inherit_codes": false
+			}
+		]
 	},
 	{
 		"name" : "Cardia Island Dock",
-		"type" : "toggle",
-		"img" : "images/flags/cardiaDock.png",
-		"codes" : "cardiaDock",
-		"disabled_img" : "images/flags/noCardiaDock.png"
+		"type" : "progressive",
+		"allow_disabled": false,
+		"stages" : [
+			{
+				"img" : "images/flags/noCardiaDock.png",
+				"img_mods": "@disabled",
+				"codes" : "noCardiaDock",
+				"inherit_codes": false
+			},
+			{
+				"img" : "images/flags/cardiaDock.png",
+				"codes" : "cardiaDock",
+				"inherit_codes": false
+			}
+		]
 	},
 	{
 		"name" : "Lefein River Dock",
-		"type" : "toggle",
-		"img" : "images/flags/lefeinRiver.png",
-		"codes" : "lefeinRiver",
-		"disabled_img" : "images/flags/noLefeinRiver.png"
+		"type" : "progressive",
+		"allow_disabled": false,
+		"stages" : [
+			{
+				"img" : "images/flags/noLefeinRiver.png",
+				"img_mods": "@disabled",
+				"codes" : "noLefeinRiver",
+				"inherit_codes": false
+			},
+			{
+				"img" : "images/flags/lefeinRiver.png",
+				"codes" : "lefeinRiver",
+				"inherit_codes": false
+			}
+		]
 	},
 	{
 		"name" : "Bridge to Lefein",
-		"type" : "toggle",
-		"img" : "images/flags/lefeinBridge.png",
-		"codes" : "lefeinBridge",
-		"disabled_img" : "images/flags/noLefeinBridge.png"
+		"type" : "progressive",
+		"allow_disabled": false,
+		"stages" : [
+			{
+				"img" : "images/flags/noLefeinBridge.png",
+				"img_mods": "@disabled",
+				"codes" : "noLefeinBridge",
+				"inherit_codes": false
+			},
+			{
+				"img" : "images/flags/lefeinBridge.png",
+				"codes" : "lefeinBridge",
+				"inherit_codes": false
+			}
+		]
 	},
 	{
 		"name" : "Gaia Mountain Pass",
-		"type" : "toggle",
-		"img" : "images/flags/gaiaMountain.png",
-		"codes" : "gaiaMountain",
-		"disabled_img" : "images/flags/noGaiaMountain.png"
+		"type" : "progressive",
+		"allow_disabled": false,
+		"stages" : [
+			{
+				"img" : "images/flags/noGaiaMountain.png",
+				"img_mods": "@disabled",
+				"codes" : "noGaiaMountain",
+				"inherit_codes": false
+			},
+			{
+				"img" : "images/flags/gaiaMountain.png",
+				"codes" : "gaiaMountain",
+				"inherit_codes": false
+			}
+		]
 	},
 	{
 		"name" : "Highway to Ordeals",
-		"type" : "toggle",
-		"img" : "images/flags/hwyToOrdeals.png",
-		"codes" : "hwyOrdeals",
-		"disabled_img" : "images/flags/noHwyToOrdeals.png"
+		"type" : "progressive",
+		"allow_disabled": false,
+		"stages" : [
+			{
+				"img" : "images/flags/noHwyToOrdeals.png",
+				"img_mods": "@disabled",
+				"codes" : "noHwyOrdeals",
+				"inherit_codes": false
+			},
+			{
+				"img" : "images/flags/hwyToOrdeals.png",
+				"codes" : "hwyOrdeals",
+				"inherit_codes": false
+			}
+		]
 	},
 	{
 		"name" : "River to Melmond",
-		"type" : "toggle",
-		"img" : "images/flags/melmondRiver.png",
-		"codes" : "melmondRiver",
-		"disabled_img" : "images/flags/noMelmondRiver.png"
+		"type" : "progressive",
+		"allow_disabled": false,
+		"stages" : [
+			{
+				"img" : "images/flags/noMelmondRiver.png",
+				"img_mods": "@disabled",
+				"codes" : "noMelmondRiver",
+				"inherit_codes": false
+			},
+			{
+				"img" : "images/flags/melmondRiver.png",
+				"codes" : "melmondRiver",
+				"inherit_codes": false
+			}
+		]
 	},
 	{
 		"name": "Sarda's Forest",
@@ -123,21 +246,57 @@
 	},
 	{
 		"name": "Hiking Trail to Airship",
-		"type": "toggle",
-		"img": "images/flags/hikingTrail.png",
-		"codes": "hikingTrail"
+		"type": "progressive",
+		"allow_disabled": false,
+		"stages": [
+			{
+				"img": "images/flags/hikingTrail.png",
+				"img_mods": "@disabled",
+				"codes": "noHikingTrail",
+				"inherit_codes": false
+			},
+			{
+				"img": "images/flags/hikingTrail.png",
+				"codes": "hikingTrail",
+				"inherit_codes": false
+			}
+		]
 	},
 	{
 		"name": "Cardia Land Bridge",
-		"type": "toggle",
-		"img": "images/flags/cardiaLandBridge.png",
-		"codes": "landBridge"
+		"type": "progressive",
+		"allow_disabled": false,
+		"stages": [
+			{
+				"img": "images/flags/cardiaLandBridge.png",
+				"img_mods": "@disabled",
+				"codes": "noLandBridge",
+				"inherit_codes": false
+			},
+			{
+				"img": "images/flags/cardiaLandBridge.png",
+				"codes": "landBridge",
+				"inherit_codes": false
+			}
+		]
 	},
 	{
 		"name": "Ship in Drydock",
-		"type": "toggle",
-		"img": "images/flags/drydock.png",
-		"codes": "drydock"
+		"type": "progressive",
+		"allow_disabled": false,
+		"stages": [
+			{
+				"img": "images/flags/drydock.png",
+				"img_mods": "@disabled",
+				"codes": "noDrydock",
+				"inherit_codes": false
+			},
+			{
+				"img": "images/flags/drydock.png",
+				"codes": "drydock",
+				"inherit_codes": false
+			}
+		]
 	},
 	{
 		"name": "Lockpicking",
@@ -163,14 +322,14 @@
 		"allow_disabled": false,
 		"stages": [
 			{
-				"img": "images/flags/prison.png",
+				"img": "images/flags/mermaidPrison.png",
 				"img_mods": "@disabled",
-				"codes": "noPrison",
+				"codes": "noMermaidPrison",
 				"inherit_codes": false
 			},
 			{
-				"img": "images/flags/prison.png",
-				"codes": "prison",
+				"img": "images/flags/mermaidPrison.png",
+				"codes": "mermaidPrison",
 				"inherit_codes": false
 			}
 		]

@@ -1,6 +1,6 @@
 [
 	{
-		"name": "Mystic Key",
+		"name": "Key",
 		"type": "toggle",
 		"img": "images/items/key.png",
 		"codes": "key"
@@ -129,7 +129,7 @@
 		"codes": "sigil"
 	},
 	{
-		"name": "Lukahn's Mark",
+		"name": "Mark",
 		"type": "toggle",
 		"img": "images/items/mark.png",
 		"codes": "mark"
@@ -143,14 +143,28 @@
 	{
 		"name": "Floater",
 		"type": "progressive",
+		"allow_disabled": false,
 		"stages": [
 			{
+				"img": "images/items/removeFloater.png",
+				"codes": "removeFloater",
+				"inherit_codes": false
+			},
+			{
 				"img": "images/items/floater.png",
-				"codes": "floater,inactiveFloater"
+				"img_mods": "@disabled",
+				"codes": "noFloater",
+				"inherit_codes": false
+			},
+			{
+				"img": "images/items/floater.png",
+				"codes": "floater",
+				"inherit_codes": false
 			},
 			{
 				"img": "images/items/airship.png",
-				"codes": "floater,airship"
+				"codes": "airship",
+				"inherit_codes": false
 			}
 		]
 	},
