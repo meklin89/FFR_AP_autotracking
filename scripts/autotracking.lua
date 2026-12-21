@@ -23,12 +23,6 @@ ScriptHost:LoadScript("scripts/autotracking/item_mapping.lua")
 ScriptHost:LoadScript("scripts/autotracking/location_mapping.lua")
 ScriptHost:LoadScript("scripts/autotracking/tab_mapping.lua")
 
-function debugLog(message)
-	if AUTOTRACKER_ENABLE_DEBUG_LOGGING then
-		print(string.format("[DEBUG] %s", message))
-	end
-end
-
 function onClear()
 	debugLog(string.format("called onClear"))
 	CUR_INDEX = -1
@@ -82,7 +76,7 @@ function onClear()
 	if chaos then
 		chaos.Active = false
 	else
-		print("onClear: could not find Chaos item")
+		debugLog("onClear: could not find Chaos item")
 	end
 
 	goal_status_key = nil
@@ -91,13 +85,13 @@ function onClear()
 	if team and team >= 0 and player and player >= 0 then
 		goal_status_key = string.format("_read_client_status_%d_%d", team, player)
 		if not Archipelago:SetNotify({goal_status_key}) then
-			print("onClear: failed to subscribe to Archipelago goal status")
+			debugLog(string.format("onClear: failed to subscribe to Archipelago goal status for key %s", goal_status_key))
 		end
 		if not Archipelago:Get({goal_status_key}) then
-			print("onClear: failed to retrieve Archipelago goal status")
+			debugLog(string.format("onClear: failed to retrieve Archipelago goal status for key %s", goal_status_key))
 		end
 	else
-		print("onClear: cannot track goal status without an Archipelago team and player")
+		debugLog("onClear: cannot track goal status without an Archipelago team and player")
 	end
 
 	current_map_key = nil
@@ -105,10 +99,10 @@ function onClear()
 		if team and team >= 0 and player and player >= 0 then
 			current_map_key = string.format("ff1_current_map_%d_%d", team, player)
 			if not Archipelago:SetNotify({current_map_key}) then
-				debugLog(string.format("onClear: failed to subscribe to current map updates"))
+				debugLog(string.format("onClear: failed to subscribe to current map updates for key %s", current_map_key))
 			end
 			if not Archipelago:Get({current_map_key}) then
-				debugLog(string.format("onClear: failed to retrieve current map"))
+				debugLog(string.format("onClear: failed to retrieve current map for key %s", current_map_key))
 			end
 		else
 			debugLog("onClear: cannot subscribe to current map without an Archipelago team and player")
@@ -139,13 +133,8 @@ function onItem(index, item_id, item_name)
 			obj.Active = true
 			debugLog(string.format("onItem: toggled object %s", v[1]))
 		elseif v[2] == "progressive" then
-			if obj.Active then
-				obj.CurrentStage = obj.CurrentStage + 1
-				debugLog(string.format("onItem: progressed object %s to stage %d", v[1], obj.CurrentStage))
-			else
-				obj.Active = true
-				debugLog(string.format("onItem: activated object %s", v[1]))
-			end
+			obj.CurrentStage = obj.CurrentStage + 1
+			debugLog(string.format("onItem: progressed object %s to stage %d", v[1], obj.CurrentStage))
 		elseif v[2] == "consumable" then
 			obj.AcquiredCount = obj.AcquiredCount + obj.Increment
 		else
@@ -201,7 +190,7 @@ function updateGoalStatus(key, value)
 		chaos.Active = true
 		debugLog("updateGoalStatus: cleared Chaos")
 	else
-		print("updateGoalStatus: could not find Chaos item")
+		debugLog("updateGoalStatus: could not find Chaos item")
 	end
 end
 
