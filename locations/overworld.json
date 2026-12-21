@@ -24,13 +24,7 @@
 			},
 			{
 				"name": "Pravoka",
-				"access_rules": [
-					"bridge",
-					"ship",
-					"airship",
-					"progressionFlag,canoe",
-					"lefeinBridge"
-				],
+				"access_rules": [],
 				"sections": [
 					{
 						"name": "Bikke",
@@ -51,12 +45,7 @@
 			},
 			{
 				"name": "Elfland",
-				"access_rules": [
-					"ship",
-					"airship",
-					"progressionFlag,canoe",
-					"bridge,canoe"
-				],
+				"access_rules": [],
 				"sections": [
 					{
 						"name": "Shop Item",
@@ -73,12 +62,7 @@
 			},
 			{
 				"name": "Melmond",
-				"access_rules": [
-					"ship,canal,slab",
-					"airship,slab",
-					"floater,airBoat,slab,ship",
-					"melmondRiver,canoe,slab"
-				],
+				"access_rules": [],
 				"sections": [
 					{
 						"name": "Dr Unne",
@@ -99,13 +83,7 @@
 			},
 			{
 				"name": "Crescent Lake",
-				"access_rules": [
-					"airship",
-					"floater,airBoat,ship",
-					"progressionFlag,canoe",
-					"ship,canal",
-					"ship,canoe"
-				],
+				"access_rules": [],
 				"sections": [
 					{
 						"name": "Sages",
@@ -126,16 +104,7 @@
 			},
 			{
 				"name": "Onrac",
-				"access_rules": [
-					"airship,canoe,oxyale",
-					"floater,airBoat,canoe,oxyale,ship",
-					"northernDocks,ship,canal,oxyale",
-					"northernDocks,airBoat,floater,ship,oxyale",
-					"landBridge,ship,canal,canoe,oxyale",
-					"landBridge,lefeinBridge,hwyOrdeals,bridge,canoe,oxyale",
-					"landBridge,lefeinRiver,hwyOrdeals,ship,canal,canoe,oxyale",
-					"landBridge,cardiaDock,ship,canal,canoe,oxyale"
-				],
+				"access_rules": [],
 				"sections": [
 					{
 						"name": "Shop Item",
@@ -152,15 +121,7 @@
 			},
 			{
 				"name": "Gaia",
-				"access_rules": [
-					"airship",
-					"floater,airBoat,ship",
-					"gaiaMountain,ship,canoe,lefeinRiver,canal",
-					"gaiaMountain,hwyOrdeals,northernDocks,ship,canal",
-					"gaiaMountain,hwyOrdeals,ship,canal,canoe",
-					"lefeinBridge,gaiaMountain,bridge",
-					"landBridge,cardiaDock,ship,canal,hwyOrdeals,gaiaMountain"
-				],
+				"access_rules": [],
 				"sections": [
 					{
 						"name": "Fairy",
@@ -181,15 +142,7 @@
 			},
 			{
 				"name": "Lefein",
-				"access_rules": [
-					"airship",
-					"floater,airBoat,ship",
-					"lefeinRiver,canoe,ship,canal",
-					"lefeinBridge,bridge",
-					"hwyOrdeals,ship,canal,canoe",
-					"northernDocks,ship,canal,hwyOrdeals",
-					"landBridge,cardiaDock,ship,canal,hwyOrdeals"
-				],
+				"access_rules": [],
 				"sections": [
 					{
 						"name": "Lefein",
@@ -366,13 +319,7 @@
 			},
 			{
 				"name": "Matoya's Cave",
-				"access_rules": [
-					"bridge",
-					"ship",
-					"airship",
-					"progressionFlag,canoe",
-					"lefeinBridge"
-				],
+				"access_rules": [],
 				"sections": [
 					{
 						"name": "Matoya's Cave - Matoya",
@@ -401,11 +348,7 @@
 			},
 			{
 				"name": "Dwarf Cave",
-				"access_rules": [
-					"progressionFlag",
-					"ship",
-					"airship"
-				],
+				"access_rules": [],
 				"sections": [
 					{
 						"name": "Dwarf Cave - Entrance 1",
@@ -466,11 +409,7 @@
 			},
 			{
 				"name": "Elf Castle",
-				"access_rules": [
-					"progressionFlag,canoe",
-					"ship",
-					"airship"
-				],
+				"access_rules": [],
 				"sections": [
 					{
 						"name": "Elf Castle - Elf Prince",
@@ -503,12 +442,7 @@
 			},
 			{
 				"name": "Marsh Cave",
-				"access_rules": [
-					"progressionFlag,canoe",
-					"ship",
-					"airship",
-					"extendedOpen"
-				],
+				"access_rules": [],
 				"sections": [
 					{
 						"name": "Top (B1) - Single",
@@ -573,16 +507,11 @@
 			},
 			{
 				"name": "Northwest Castle",
-				"access_rules": [
-					"progressionFlag,canoe",
-					"ship",
-					"airship"
-				],
+				"access_rules": [],
 				"sections": [
 					{
 						"name": "Astos",
-						"access_rules": [ "crown" ],
-						"hosted_item": "astos"
+						"ref": "Northwest Castle/Astos/Northwest Castle - Astos"
 					},
 					{
 						"name": "Northwest Castle - Treasury 1",
@@ -607,14 +536,7 @@
 			},
 			{
 				"name": "Titan's Tunnel",
-				"access_rules": [
-					"ruby,airship,titanTrove",
-					"ruby,floater,airBoat,titanTrove,ship",
-					"ruby,ship,canal,titanTrove",
-					"melmondRiver,canoe,ruby,titanTrove",
-					"noTitanTrove,noSardaForest,airship",
-					"noTitanTrove,noSardaForest,floater,airBoat,ship"
-				],
+				"access_rules": [],
 				"sections": [
 					{
 						"name": "Titan's Tunnel - Chest 1",
@@ -647,22 +569,11 @@
 			},
 			{
 				"name": "Sarda's Cave",
-				"access_rules": [
-					"airship,noSardaForest",
-					"floater,airBoat,noSardaForest,ship",
-					"ruby,ship,canal",
-					"melmondRiver,canoe,ruby",
-					"sardaForest,airship,ruby",
-					"sardaForest,floater,airBoat,ruby,ship"
-				],
+				"access_rules": [],
 				"sections": [
 					{
 						"name": "Sarda",
-						"access_rules": [
-							"earlySarda",
-							"vampire"
-						],
-						"hosted_item": "sarda"
+						"ref": "Sarda's Cave/Sarda/Sarda's Cave - Sarda"
 					}
 				],
 				"map_locations": [
@@ -675,12 +586,7 @@
 			},
 			{
 				"name": "Earth Cave",
-				"access_rules": [
-					"airship",
-					"floater,airBoat,ship",
-					"ship,canal",
-					"melmondRiver,canoe"
-				],
+				"access_rules": [],
 				"sections": [
 					{
 						"name": "Giant's Floor (B1) - Single",
@@ -793,13 +699,7 @@
 			},
 			{
 				"name": "Ice Cave",
-				"access_rules": [
-					"airship",
-					"floater,airBoat,ship",
-					"ship,canoe",
-					"bridge,canoe",
-					"progressionFlag,canoe"
-				],
+				"access_rules": [],
 				"sections": [
 					{
 						"name": "Bottom (B3) - IceD Room 1",
@@ -876,12 +776,7 @@
 			},
 			{
 				"name": "Gurgu Volcano",
-				"access_rules": [
-					"airship",
-					"floater,airBoat,ship",
-					"progressionFlag,canoe",
-					"ship,canoe"
-				],
+				"access_rules": [],
 				"sections": [
 					{
 						"name": "Armory Floor (B2) - Guarded",
@@ -1030,15 +925,7 @@
 			},
 			{
 				"name": "Bahamut's Lair",
-				"access_rules": [
-					"airship",
-					"floater,airBoat,ship",
-					"cardiaDock,ship,canal",
-					"landBridge,lefeinBridge,hwyOrdeals,bridge",
-					"landBridge,lefeinRiver,hwyOrdeals,ship,canal,canoe",
-					"landBridge,northernDocks,hwyOrdeals,ship,canal",
-					"landBridge,northernDocks,canoe,ship,canal"
-				],
+				"access_rules": [],
 				"sections": [
 					{
 						"name": "Bahamut - Promotion",
@@ -1058,15 +945,7 @@
 			},
 			{
 				"name": "Bahamut's Lair",
-				"access_rules": [
-					"airship",
-					"floater,airBoat,ship",
-					"cardiaDock,ship,canal",
-					"landBridge,lefeinBridge,hwyOrdeals,bridge",
-					"landBridge,lefeinRiver,hwyOrdeals,ship,canal,canoe",
-					"landBridge,northernDocks,hwyOrdeals,ship,canal",
-					"landBridge,northernDocks,canoe,ship,canal"
-				],
+				"access_rules": [],
 				"sections": [
 					{
 						"name": "Bahamut - Promotion",
@@ -1138,15 +1017,7 @@
 			},
 			{
 				"name": "Cardia Grassy Island",
-				"access_rules": [
-					"airship",
-					"floater,airBoat,ship",
-					"landBridge,cardiaDock,ship,canal",
-					"landBridge,lefeinBridge,hwyOrdeals,bridge",
-					"landBridge,lefeinRiver,hwyOrdeals,ship,canal,canoe",
-					"landBridge,northernDocks,hwyOrdeals,ship,canal",
-					"landBridge,northernDocks,canoe,ship,canal"
-				],
+				"access_rules": [],
 				"sections": [
 					{
 						"name": "Cardia Grassy Island - Entrance",
@@ -1171,15 +1042,7 @@
 			},
 			{
 				"name": "Cardia Swamp Island",
-				"access_rules": [
-					"airship",
-					"floater,airBoat,ship",
-					"landBridge,cardiaDock,ship,canal",
-					"landBridge,lefeinBridge,hwyOrdeals,bridge",
-					"landBridge,lefeinRiver,hwyOrdeals,ship,canal,canoe",
-					"landBridge,northernDocks,hwyOrdeals,ship,canal",
-					"landBridge,northernDocks,canoe,ship,canal"
-				],
+				"access_rules": [],
 				"sections": [
 					{
 						"name": "Cardia Swamp Island - Chest 1",
@@ -1204,15 +1067,7 @@
 			},
 			{
 				"name": "Cardia Forest Island",
-				"access_rules": [
-					"airship",
-					"floater,airBoat,ship",
-					"landBridge,cardiaDock,ship,canal",
-					"landBridge,lefeinBridge,hwyOrdeals,bridge",
-					"landBridge,lefeinRiver,hwyOrdeals,ship,canal,canoe",
-					"landBridge,northernDocks,hwyOrdeals,ship,canal",
-					"landBridge,northernDocks,canoe,ship,canal"
-				],
+				"access_rules": [],
 				"sections": [
 					{
 						"name": "Cardia Forest Island - Entrance 1",
@@ -1253,16 +1108,7 @@
 			},
 			{
 				"name": "Castle of Ordeals",
-				"access_rules": [
-					"airship,canoe,earlyOrdeals",
-					"airship,canoe,crown",
-					"floater,airBoat,canoe,ship,earlyOrdeals",
-					"floater,airBoat,canoe,ship,crown",
-					"ship,canal,canoe,earlyOrdeals",
-					"ship,canal,canoe,crown",
-					"lefeinBridge,hwyOrdeals,bridge,canoe,earlyOrdeals",
-					"lefeinBridge,hwyOrdeals,bridge,canoe,crown"
-				],
+				"access_rules": [],
 				"sections": [
 					{
 						"name": "Top Floor (3F) - Single",
@@ -1311,15 +1157,7 @@
 			},
 			{
 				"name": "Waterfall Cave",
-				"access_rules": [
-					"airship,canoe",
-					"floater,airBoat,canoe,ship",
-					"northernDocks,ship,canal,canoe",
-					"landBridge,ship,canal,canoe",
-					"landBridge,lefeinBridge,hwyOrdeals,bridge,canoe",
-					"landBridge,lefeinRiver,hwyOrdeals,ship,canal,canoe",
-					"landBridge,cardiaDock,ship,canal,canoe"
-				],
+				"access_rules": [],
 				"sections": [
 					{
 						"name": "Waterfall Cave - Chest 1",
@@ -1360,16 +1198,7 @@
 			},
 			{
 				"name": "Sea Shrine",
-				"access_rules": [
-					"airship,canoe,oxyale",
-					"floater,airBoat,canoe,oxyale,ship",
-					"northernDocks,ship,canal,oxyale",
-					"northernDocks,airBoat,floater,ship,oxyale",
-					"landBridge,ship,canal,canoe,oxyale",
-					"landBridge,lefeinBridge,hwyOrdeals,bridge,canoe,oxyale",
-					"landBridge,lefeinRiver,hwyOrdeals,ship,canal,canoe,oxyale",
-					"landBridge,cardiaDock,ship,canal,canoe,oxyale"
-				],
+				"access_rules": [],
 				"sections": [
 					{
 						"name": "Split Floor (B3) - Kraken Side",
@@ -1514,14 +1343,7 @@
 			},
 			{
 				"name": "Mirage Tower",
-				"access_rules": [
-					"airship,chime",
-					"floater,airBoat,chime,ship",
-					"northernDocks,chime,ship,canal",
-					"lefeinBridge,bridge,hwyOrdeals,chime",
-					"hwyOrdeals,ship,canoe,canal,chime",
-					"landBridge,cardiaDock,ship,canal,chime"
-				],
+				"access_rules": [],
 				"sections": [
 					{
 						"name": "Mirage Tower (1F) - Chest 1",
@@ -1606,14 +1428,7 @@
 			},
 			{
 				"name": "Sky Fortress",
-				"access_rules": [
-					"airship,chime,cube",
-					"floater,airBoat,chime,cube,ship",
-					"northernDocks,chime,ship,canal,cube",
-					"lefeinBridge,bridge,hwyOrdeals,chime,cube",
-					"hwyOrdeals,ship,canal,canoe,chime,cube",
-					"landBridge,cardiaDock,ship,canal,chime,cube"
-				],
+				"access_rules": [],
 				"sections": [
 					{
 						"name": "Sky Plus (1F) - Solo",
