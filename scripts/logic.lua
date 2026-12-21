@@ -1,3 +1,15 @@
+function canBreakOrb()
+	local hasEarthOrb = Tracker:FindObjectForCode("earthorb").CurrentStage > 0
+	local hasFireOrb = Tracker:FindObjectForCode("fireorb").CurrentStage > 0
+	local hasWaterOrb = Tracker:FindObjectForCode("waterorb").CurrentStage > 0
+	local hasAirOrb = Tracker:FindObjectForCode("airorb").CurrentStage > 0
+	if IS_SHARD_HUNT then
+		return hasEnoughShards()
+	else
+		return hasEarthOrb and hasFireOrb and hasWaterOrb and hasAirOrb
+	end
+end
+
 function hasEnoughShards()
 		local shardCountItem = Tracker:FindObjectForCode("shards")
 		local shardCountMax = Tracker:FindObjectForCode("shardsRequired")
@@ -7,12 +19,4 @@ function hasEnoughShards()
 		else
 			return 0
 		end
-end
-
-function canBreakOrb()
-	if IS_SHARD_HUNT then
-		return hasEnoughShards()
-	else
-		return Tracker:FindObjectForCode("earthorb").CurrentStage > 0 and Tracker:FindObjectForCode("fireorb").CurrentStage > 0 and Tracker:FindObjectForCode("waterorb").CurrentStage > 0 and Tracker:FindObjectForCode("airorb").CurrentStage > 0
-	end
 end
