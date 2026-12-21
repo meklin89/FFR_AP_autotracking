@@ -73,7 +73,7 @@
 				[ "airBoat", "drydock" ],
 				[ "earlyKing", "noTitanTrove" ],
 				[ "earlySarda", "BahamutHoard" ],
-				[ "earlySage", "noPrison" ],
+				[ "earlySage", "noMermaidPrison" ],
 				[ "earlyOrdeals", "noLockpicking" ]
 			]
 		}
@@ -88,7 +88,7 @@
 			"rows": [
 				[ "earlyKing", "noTitanTrove" ],
 				[ "earlySarda", "BahamutHoard" ],
-				[ "earlySage", "noPrison" ],
+				[ "earlySage", "noMermaidPrison" ],
 				[ "earlyOrdeals", "noLockpicking" ]
 			]
 		}
