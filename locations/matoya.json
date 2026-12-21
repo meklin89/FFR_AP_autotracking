@@ -7,10 +7,8 @@
 			"bridge",
 			"ship",
 			"airship",
-			"extendedOpen,canoe",
-			"openProgression,canoe",
-			"lefeinBridge",
-			"ship,airBoat"
+			"progressionFlag,canoe",
+			"lefeinBridge"
 		],
 		"children": [
 			{

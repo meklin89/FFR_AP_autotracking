@@ -33,11 +33,6 @@
 				"name": "Mermaid Side",
 				"sections": [
 					{
-						"access_rules": [
-							"noPrison",
-							"key,prison",
-							"[key],prison,lockpicking"
-						],
 						"name": "Split Floor (B3) - Mermaid Side",
 						"item_count": 1
 					}
@@ -331,9 +326,9 @@
 				"sections": [
 					{
 						"access_rules": [
-							"noPrison",
-							"key,prison",
-							"[key],prison,lockpicking"
+							"noMermaidPrison",
+							"key,mermaidPrison",
+							"[key],mermaidPrison,lockpicking"
 						],
 						"name": "Mermaids (B1) - Passby",
 						"item_count": 1
@@ -352,9 +347,9 @@
 				"sections": [
 					{
 						"access_rules": [
-							"noPrison",
-							"key,prison",
-							"[key],prison,lockpicking"
+							"noMermaidPrison",
+							"key,mermaidPrison",
+							"[key],mermaidPrison,lockpicking"
 						],
 						"name": "Mermaids (B1) - Bubbles 1",
 						"item_count": 1
@@ -373,9 +368,9 @@
 				"sections": [
 					{
 						"access_rules": [
-							"noPrison",
-							"key,prison",
-							"[key],prison,lockpicking"
+							"noMermaidPrison",
+							"key,mermaidPrison",
+							"[key],mermaidPrison,lockpicking"
 						],
 						"name": "Mermaids (B1) - Bubbles 2",
 						"item_count": 1
@@ -394,9 +389,9 @@
 				"sections": [
 					{
 						"access_rules": [
-							"noPrison",
-							"key,prison",
-							"[key],prison,lockpicking"
+							"noMermaidPrison",
+							"key,mermaidPrison",
+							"[key],mermaidPrison,lockpicking"
 						],
 						"name": "Mermaids (B1) - Incentive 1",
 						"item_count": 1
@@ -415,9 +410,9 @@
 				"sections": [
 					{
 						"access_rules": [
-							"noPrison",
-							"key,prison",
-							"[key],prison,lockpicking"
+							"noMermaidPrison",
+							"key,mermaidPrison",
+							"[key],mermaidPrison,lockpicking"
 						],
 						"name": "Mermaids (B1) - Incentive 2",
 						"item_count": 1
@@ -436,9 +431,9 @@
 				"sections": [
 					{
 						"access_rules": [
-							"noPrison",
-							"key,prison",
-							"[key],prison,lockpicking"
+							"noMermaidPrison",
+							"key,mermaidPrison",
+							"[key],mermaidPrison,lockpicking"
 						],
 						"name": "Mermaids (B1) - Incentive Major",
 						"item_count": 1
@@ -457,9 +452,9 @@
 				"sections": [
 					{
 						"access_rules": [
-							"noPrison",
-							"key,prison",
-							"[key],prison,lockpicking"
+							"noMermaidPrison",
+							"key,mermaidPrison",
+							"[key],mermaidPrison,lockpicking"
 						],
 						"name": "Mermaids (B1) - Entrance 1",
 						"item_count": 1
@@ -478,9 +473,9 @@
 				"sections": [
 					{
 						"access_rules": [
-							"noPrison",
-							"key,prison",
-							"[key],prison,lockpicking"
+							"noMermaidPrison",
+							"key,mermaidPrison",
+							"[key],mermaidPrison,lockpicking"
 						],
 						"name": "Mermaids (B1) - Entrance 2",
 						"item_count": 1
@@ -499,9 +494,9 @@
 				"sections": [
 					{
 						"access_rules": [
-							"noPrison",
-							"key,prison",
-							"[key],prison,lockpicking"
+							"noMermaidPrison",
+							"key,mermaidPrison",
+							"[key],mermaidPrison,lockpicking"
 						],
 						"name": "Mermaids (B1) - Entrance 3",
 						"item_count": 1
@@ -520,9 +515,9 @@
 				"sections": [
 					{
 						"access_rules": [
-							"noPrison",
-							"key,prison",
-							"[key],prison,lockpicking"
+							"noMermaidPrison",
+							"key,mermaidPrison",
+							"[key],mermaidPrison,lockpicking"
 						],
 						"name": "Mermaids (B1) - Four-Corner First",
 						"item_count": 1
@@ -541,9 +536,9 @@
 				"sections": [
 					{
 						"access_rules": [
-							"noPrison",
-							"key,prison",
-							"[key],prison,lockpicking"
+							"noMermaidPrison",
+							"key,mermaidPrison",
+							"[key],mermaidPrison,lockpicking"
 						],
 						"name": "Mermaids (B1) - Four-Corner Second",
 						"item_count": 1
@@ -562,9 +557,9 @@
 				"sections": [
 					{
 						"access_rules": [
-							"noPrison",
-							"key,prison",
-							"[key],prison,lockpicking"
+							"noMermaidPrison",
+							"key,mermaidPrison",
+							"[key],mermaidPrison,lockpicking"
 						],
 						"name": "Mermaids (B1) - Four-Corner Third",
 						"item_count": 1
@@ -583,9 +578,9 @@
 				"sections": [
 					{
 						"access_rules": [
-							"noPrison",
-							"key,prison",
-							"[key],prison,lockpicking"
+							"noMermaidPrison",
+							"key,mermaidPrison",
+							"[key],mermaidPrison,lockpicking"
 						],
 						"name": "Mermaids (B1) - Four-Corner Fourth",
 						"item_count": 1

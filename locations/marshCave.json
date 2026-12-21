@@ -4,10 +4,10 @@
 		"chest_opened_img": "images/misc/chestOpened.png",
 		"name": "Marsh Cave",
 		"access_rules": [
-			"openProgression,canoe",
+			"progressionFlag,canoe",
 			"ship",
 			"airship",
-			"extendedOpen"
+			"openProgression"
 		],
 		"children": [
 			{

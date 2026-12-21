@@ -5,7 +5,8 @@
 		"name": "Dwarf Cave",
 		"access_rules": [
 			"progressionFlag",
-			"ship",
+			"noOpenProgression,noDrydock,ship",
+			"drydock,airBoat,ship,floater",
 			"airship"
 		],
 		"children": [
